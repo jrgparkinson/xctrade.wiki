@@ -5,10 +5,15 @@ The aim of this game is to make as much money as possible. The primary way to ma
 
 At the end of the season, all shares become effectively worthless as there are no races left in which athletes can earn dividends. The winner is the player who was the most cash left at this point.
 
+## User accounts and privacy
+To create a user account you need a Google account, which is used for authentication purposes. This way, we do not store any personal information like passwords. Your player name will initially be set to the name of your google account, but can be changed at any time.
+
 # Nomenclature
 * Volume - number of shares in an athlete
 * Unit price - Price per unit volume of an athlete
 * Value - value of an athlete, based on the volume-averaged unit price of the last two trades
+
+All volumes and prices are given to 2 decimal places.
 
 # Dividends
 Dividends are calculated after each race that is listed under the "Races" tab. Different races are considered more or less prestigious, and will therefore award higher/lower dividends. The formula used to compute the dividend _D_ is based on linear interpolation of a runners position _p_ relative to the total number of competitors _N_:
