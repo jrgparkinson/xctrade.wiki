@@ -33,8 +33,8 @@ As you can imagine, the above buying/selling only works when other players also 
 
 The exact formula for the price offered by the bank to sell (_Ps_) or buy (_Pb_) is based on the current athlete value _V_, and the number of shares to be traded _N_:
 
-_Ps = V * 1.05^V_
+_Ps = V * N * 1.05^N_
 
-_Pb = V * 0.97^V_
+_Pb = V * N * 0.97^N_
 
 
