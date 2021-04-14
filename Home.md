@@ -31,9 +31,10 @@ Player Z has already placed an order to sell 3 shares of Athlete A $14 per share
 ## Bank
 As you can imagine, the above buying/selling only works when other players also want to buy/sell the same athlete, which can lead to a stagnant market. To provide liquidity, there also exists the Cowley Club Bank (or "the Bank") which has significant cash reserves and starts the game with large shares in all athletes. The bank will automatically buy or sell shares in an athlete at a few percentage points below/above the market value.
 
-The exact formula for the price offered by the bank to sell (_Ps_) or buy (_Pb_) is based on the current athlete value _v_, and the number of shares to be traded _N_:
+The exact formula for the price offered by the bank to sell (_Ps_) or buy (_Pb_) is based on the current athlete value _V_, and the number of shares to be traded _N_:
 
-_Ps = v1.05^v_
-_Pb = v0.97^v_
+_Ps = V * 1.05^V_
+
+_Pb = V * 0.97^V_
 
 
