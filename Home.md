@@ -5,6 +5,9 @@ The aim of this game is to make as much money as possible. The primary way to ma
 
 At the end of the season, all shares become effectively worthless as there are no races left in which athletes can earn dividends. The winner is the player who was the most cash left at this point.
 
+## The app
+The app is currently hosted for free at https://xctrade.herokuapp.com/. As a free app, there are several limitations, the first being that after periods of inactivity it will go to sleep, and the first person to visit it will have to wait ~20 seconds for the app to reboot.
+
 ## User accounts and privacy
 To create a user account you need a Google account, which is used for authentication purposes. This way, we do not store any personal information like passwords. Your player name will initially be set to the name of your google account, but can be changed at any time.
 
