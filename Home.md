@@ -5,10 +5,28 @@ The aim of this game is to make as much money as possible. The primary way to ma
 
 At the end of the season, all shares become effectively worthless as there are no races left in which athletes can earn dividends. The winner is the player who was the most cash left at this point.
 
+# Nomenclature
+* Volume - number of shares in an athlete
+* Unit price - Price per unit volume of an athlete
+* Value - value of an athlete, based on the volume-averaged unit price of the last two trades
+
 # Dividends
-* How/when calculated
+Dividends are calculated after each race that is listed under the "Races" tab. Different races are considered more or less prestigious, and will therefore award higher/lower dividends. The formula used to compute the dividend _D_ is based on linear interpolation of a runners position _p_ relative to the total number of competitors _N_:
+
+_D = dmin + (dmax - dmin) * (N-p)/(N-1)_
+
+where _dmin_ is the minimum dividend for the race, and _dmax_ is the maximum. This is the divdend paid per share owner, so if you owned 5 shares in an athlete and they finished first in a race with a max dividend of $100, you would earn $500.
+
+Dividends are only computed and paid once the results master has put the results in the system. This may be a few days after the race actually happened - remember this if selling shares just after a race.
 
 # Buying and selling
-* Basics
-* How the bank works
+Shares can be bought or sold through the "Trade" tab. Select an athlete you want to trade, and place an order to buy or sell some volume at the price you want. Orders will be automatically filled as far as possible by matching against pre-existing orders. For example
 
+You (player X) create an order to buy 2 shares of athlete A at $13 per share.
+Player Y has already placed an order to sell 1.5 share of Athlete A $11 per share.
+Player Z has already placed an order to sell 3 shares of Athlete A $14 per share.
+
+=> You will end up selling buying 1.5 shares from player Y, at $12 per share (midway between your two prices), and not matching the order from player Z. Your order will remain at: buying 0.5 shares of athlete A at $13/share.
+
+## Bank
+As you can imagine, the above buying/selling only works when other players also want to buy/sell the same athlete, which can lead to a stagnant market. To provide liquidity, there also exists the Cowley Club Bank (or "the Bank") which has significant cash reserves and starts the game with large shares in all athletes. The bank will automatically buy or sell shares in an athlete at a few percentage points below/above the market value.
