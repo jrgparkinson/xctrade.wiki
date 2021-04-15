@@ -46,3 +46,22 @@ _Ps = V * N * 1.05^N_
 _Pb = V * N * 0.97^N_
 
 
+# Start of the season - the auction
+At the start of the season, the bank holds all the shares and every player has $100 to spend. There is an auction where you can place bids for the athletes you want, which allows you to decide exactly how much you think they're worth. After the auction closes, all bids are processed from highest unit price to lowest price. Thereafter, you are free to trade shares with other players or the bank. 
+
+## Examples of auction bids being settled
+### Example 1
+The bank holds 5 shares of athlete X, and all players have $100
+Player A bids for 4 shares of athlete X @ $3/share
+Player B bids for 3 shares of athlete X @ $2/share
+Player C bids for 10 shares of athlete X @ $1/share
+
+Player A offered the highest price so gets all 4 desired shares paying $3 per share. Player B gets the 1 remaining share for $2, and player C gets nothing.
+
+### Example 2
+The bank holds 5 shares of athlete X, and all players have $100
+Player A bids for 40 shares of athlete X @ $2/share
+Player A also bids for 100 shares of athlete Y @ $1/share
+
+The highest price bid is processed first, so player A gets 40 shares of athlete X, then with their remaining $20 gets 20 shares of athlete Y.
+
