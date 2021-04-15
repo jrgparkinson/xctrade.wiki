@@ -51,11 +51,10 @@ At the start of the season, the bank holds all the shares and every player has $
 
 ## Examples of auction bids being settled
 ### Example 1
-The bank holds 5 shares of athlete X, and all players have $100
-
-Player A bids for 4 shares of athlete X @ $3/share
-Player B bids for 3 shares of athlete X @ $2/share
-Player C bids for 10 shares of athlete X @ $1/share
+> The bank holds 5 shares of athlete X, and all players have 00
+> Player A bids for 4 shares of athlete X @ /share
+> Player B bids for 3 shares of athlete X @ /share
+> Player C bids for 10 shares of athlete X @ /share
 
 Player A offered the highest price so gets all 4 desired shares paying $3 per share. Player B gets the 1 remaining share for $2, and player C gets nothing.
 
